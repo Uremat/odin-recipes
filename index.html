@@ -1,64 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
+<section class="overlay">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Project: Recipes</title>
-    <h1> Project: Recipes</h1>
+    <p class="title"> Project: Recipes</p>
 </head>
-<body>
     <!-- Header section -->
-    <h1> Welcome to our Recipes Website!</h1>
-    <p><img src="images/chef-cooking.gif" alt="Chef Whipping in the Kitchen" width = 450 height = 300></p>
-    <p> Here we provide a variety of delicious recipes for you to try.</p>
-    <p> whether you are an experienced chef or have only begin your
-        culinary journey, 
-    <p> we like to expose you with multiple delicious
+    <p class="header"> Welcome to our Recipes Website!</p>
+    <p><img src="images/chef-cooking.gif" class="image" alt="Chef Whipping in the Kitchen"></p>
+    <p class="intro"> Here we provide a variety of delicious recipes for you to try.
+        whether you are an experienced chef or have only begin your
+        culinary journey, we like to expose you with multiple delicious
         dishes that you can easily prepare at home. 
-    <p>    Please feel free
+        Please feel free
         to explore our page and discover new recipes to try.
-        </p>
+    </p>
+
+    <!--Overlay-->
+    <div id="overlay"></div>
     <!--Page List for Different Recipes-->
 
     <!--Meal List-->
-    <h1><em>Meals You'll Love</em></h1>
+    <p class="title"><em>Meals You'll Love</em></p>
     <h2>Here are some of our favorite meals that you will die for once you try them.</h2>
     <p></p>
    <ul>
-        <li><h3>Butter Chicken with Naan Bread</h3></li>
-        <p>
-            <a href="./pages/Butter-Chicken.html" target ="_blank" rel="noreferrer">Butter Chicken with Naan Bread</a>
-        </p>
-        <li><h3>Grilled Cheese and Tomato Soup</h3></li>
-        <p>
-            <a href="./pages/Grilled-Cheese.html" target ="_blank" rel="noreferrer">Grilled Cheese and Tomato Soup</a>
-        </p>
-        <li><h3>Briased Beef with Mash Potatoes</h3></li>
-        <p>
-            <a href="./pages/Braised-Beef.html" target ="_blank" rel="noreferrer">Briased Beef with Mash Potatoes</a>
-        </p>
+            <column><a href="pages/Butter-Chicken.html" rel="noreferrer" class="links">Butter Chicken with Naan Bread</a></column>
+            <a href="pages/Grilled-Cheese.html" rel="noreferrer" class="links">Grilled Cheese and Tomato Soup</a>
+            <a href="pages/Braised-Beef.html" rel="noreferrer" class="links">Briased Beef with Mash Potatoes</a>
     </ul>
+    
     <!-- Dessert List-->
-     <h1><em>Desserts You'll Never Get Over</em></h1>
-     <h2>These desserts will be what everyone talks about once they have a try</h2>
+     <p class="title"><em>Desserts You'll Never Get Over</em></p>
+     <h2>These desserts will be what everyone talks about once they have a try!</h2>
     <ul>
-        <li><h3>Chocolate Lava Cake</h3></li>
-        <p>
-            <a href="./pages/Chocolate-Lava-Cake.html" target ="_blank" rel="noreferrer">Chocolate Lava Cake</a>
-        </p>
-        <li><h3>Tiramisu</h3></li>
-        <p>
-            <a href="./pages/Tiramisu.html" target ="_blank" rel="noreferrer">Tiramisu</a>
-        </p>
-        <li><h3>Creme Brulee</h3></li>
-        <p>
-            <a href="./pages/Creme-Brulee.html" target ="_blank" rel="noreferrer">Creme Brulee</a>
-        </p>
+        <a href="pages/Chocolate-Lava-Cake.html" rel="noreferrer" class="links">Chocolate Lava Cake</a>
+        <a href="pages/Tiramisu.html" rel="noreferrer" class="links">Tiramisu</a>
+        <a href="pages/Creme-Brulee.html" rel="noreferrer" class="links">Creme Brulee</a>
     </ul>
      
     <!--Footer section -->
     <footer>
         <p>&copy; 2026 Matthew's Recipes Website. All rights reserved.</p>
     </footer>
+</section>
 </body>
 </html>
